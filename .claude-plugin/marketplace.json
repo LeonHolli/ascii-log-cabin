@@ -1,0 +1,13 @@
+{
+  "name": "ascii-log-cabin",
+  "owner": {
+    "name": "LeonHolli"
+  },
+  "plugins": [
+    {
+      "name": "ascii-log-cabin",
+      "source": "./",
+      "description": "A log cabin drawn entirely in text characters: a stone fireplace with a flickering fire, a sleeping cat, candles, and snow falling past a moonlit window with fir trees."
+    }
+  ]
+}
